@@ -1,0 +1,104 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Minimalist Wooden Chair",
+      "price": 129.99,
+      "category": "Furniture",
+      "rating": 4.6,
+      "stock": 34,
+      "image": "https://picsum.photos/seed/chair1/400",
+      "description": "A lightweight, minimalist chair made from premium oak wood."
+    },
+    {
+      "id": 2,
+      "title": "Classic Cotton T-Shirt",
+      "price": 19.99,
+      "category": "Fashion",
+      "rating": 4.4,
+      "stock": 120,
+      "image": "https://picsum.photos/seed/shirt2/400",
+      "description": "High-quality cotton t-shirt available in multiple colors."
+    },
+    {
+      "id": 3,
+      "title": "Noise Cancelling Headphones",
+      "price": 249.99,
+      "category": "Electronics",
+      "rating": 4.8,
+      "stock": 15,
+      "image": "https://picsum.photos/seed/headphone3/400",
+      "description": "Wireless headphones with advanced noise cancellation system."
+    },
+    {
+      "id": 4,
+      "title": "Stainless Steel Water Bottle",
+      "price": 14.99,
+      "category": "Accessories",
+      "rating": 4.5,
+      "stock": 60,
+      "image": "https://picsum.photos/seed/bottle4/400",
+      "description": "Eco-friendly insulated bottle that keeps drinks cold for 24 hours."
+    },
+    {
+      "id": 5,
+      "title": "Smart Watch Series X",
+      "price": 199.99,
+      "category": "Electronics",
+      "rating": 4.7,
+      "stock": 27,
+      "image": "https://picsum.photos/seed/watch5/400",
+      "description": "Track your health, fitness, and notifications effortlessly."
+    },
+    {
+      "id": 6,
+      "title": "Modern Table Lamp",
+      "price": 59.99,
+      "category": "Home Decor",
+      "rating": 4.3,
+      "stock": 42,
+      "image": "https://picsum.photos/seed/lamp6/400",
+      "description": "LED desk lamp with adjustable brightness and warm tone."
+    },
+    {
+      "id": 7,
+      "title": "Running Shoes Pro",
+      "price": 89.99,
+      "category": "Fashion",
+      "rating": 4.6,
+      "stock": 50,
+      "image": "https://picsum.photos/seed/shoes7/400",
+      "description": "Lightweight and breathable running shoes for daily training."
+    },
+    {
+      "id": 8,
+      "title": "Ergonomic Office Desk",
+      "price": 349.99,
+      "category": "Furniture",
+      "rating": 4.9,
+      "stock": 9,
+      "image": "https://picsum.photos/seed/desk8/400",
+      "description": "Spacious and height-adjustable desk for productivity."
+    },
+    {
+      "id": 9,
+      "title": "Gaming Keyboard RGB",
+      "price": 69.99,
+      "category": "Electronics",
+      "rating": 4.5,
+      "stock": 75,
+      "image": "https://picsum.photos/seed/keyboard9/400",
+      "description": "Mechanical keyboard with customizable RGB lighting."
+    },
+    {
+      "id": 10,
+      "title": "Soft Plush Blanket",
+      "price": 24.99,
+      "category": "Home Decor",
+      "rating": 4.4,
+      "stock": 100,
+      "image": "https://picsum.photos/seed/blanket10/400",
+      "description": "Warm and cozy blanket made from ultra-soft microfiber."
+    }
+  ]
+}
