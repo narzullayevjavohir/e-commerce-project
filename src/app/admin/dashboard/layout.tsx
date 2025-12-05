@@ -1,7 +1,13 @@
-"use client";
-
 import React from "react";
 import Link from "next/link";
+
+const links = [
+  { href: "/dashboard", label: "Home" },
+  { href: "/products", label: "Products" },
+  { href: "/orders", label: "Orders" },
+  { href: "/users", label: "Users" },
+  { href: "/settings", label: "Settings" },
+];
 
 export default function DashboardLayout({
   children,
@@ -14,30 +20,17 @@ export default function DashboardLayout({
         <h2 className="text-2xl font-bold mb-8">Dashboard</h2>
 
         <nav className="flex flex-col gap-4 text-gray-700">
-          <Link href="/dashboard" className="hover:text-black transition">
-            Home
-          </Link>
-          <Link
-            href="/dashboard/products"
-            className="hover:text-black transition"
-          >
-            Products
-          </Link>
-          <Link
-            href="/dashboard/orders"
-            className="hover:text-black transition"
-          >
-            Orders
-          </Link>
-          <Link href="/dashboard/users" className="hover:text-black transition">
-            Users
-          </Link>
-          <Link
-            href="/dashboard/settings"
-            className="hover:text-black transition"
-          >
-            Settings
-          </Link>
+          {links.map((link) => (
+            <Link
+              key={link.href}
+              href={`/admin${link.href !== "/dashboard" ? "/dashboard" : ""}${
+                link.href
+              }`}
+              className="hover:text-blue-600"
+            >
+              {link.label}
+            </Link>
+          ))}
         </nav>
       </aside>
 
